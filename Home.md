@@ -5,3 +5,7 @@ The swupd-client package provides a reference implementation of a software updat
 # Basic client usage
 
 For basics about how to use the client program, see [[this page|SWUPD-basic-usage]].
+
+# Reporting bugs
+
+See [[Reporting-bugs]].
