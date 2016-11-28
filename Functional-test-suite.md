@@ -1,4 +1,4 @@
-SWUPD client has a functional test suite that is enabled by default. The configure flag `--disable-tests` passed at build time prevents the test suite from running.
+swupd-client has a functional test suite that is enabled by default. The configure flag `--disable-tests` passed at build time prevents the test suite from running.
 
 To run the test suite:
 
