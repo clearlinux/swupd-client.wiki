@@ -6,6 +6,11 @@ The swupd-client package provides a reference implementation of a software updat
 
 For basics about how to use the client program, see [[this page|SWUPD-basic-usage]].
 
+# Testing
+
+* [[Functional-test-suite]]
+* [[Coverage-report]]
+
 # Server documentation
 
 The update content is created with swupd-server, which lives in a [[separate repo|https://github.com/clearlinux/swupd-server]], and is documented [[here|https://github.com/clearlinux/swupd-server/wiki]].
