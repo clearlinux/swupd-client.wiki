@@ -6,4 +6,4 @@ To run the test suite:
 $ make check
 ```
 
-**Note:** The test suite calls sudo as required, so having root privilege with sudo is also a prerequisite.
+**Note:** The test suite calls `sudo` as required, so having root privilege with sudo is also a prerequisite.
