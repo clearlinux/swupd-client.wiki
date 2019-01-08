@@ -4,7 +4,7 @@ The swupd-client package provides a reference implementation of a software updat
 
 # Basic client usage
 
-For basics about how to use the client program, see [[this page|SWUPD-basic-usage]].
+For basics about how to use the client program, see [[this page|https://clearlinux.org/documentation/clear-linux/guides/maintenance/swupd-guide]].
 
 # Testing
 
